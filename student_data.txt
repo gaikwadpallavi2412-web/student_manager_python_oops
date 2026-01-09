@@ -1,0 +1,8 @@
+Pallavi Gaikwad	101	89	10	A
+Manoj More	102	72	10	A
+Bhumi Gaikwad	103	54	3	A
+Amit Singh	104	23	5	C
+Ashma Roy	105	69	4	A
+Damyanti More	106	99	3	A
+Khyati Pal	107	80	4	B
+Alisha Rai	108	35	6	A
